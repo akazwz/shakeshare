@@ -1,9 +1,13 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "react-router-app",
+  "name": "shakeshare",
   "compatibility_date": "2025-04-04",
   "main": "./workers/app.ts",
-  "vars": {
-    "VALUE_FROM_CLOUDFLARE": "Hello from Cloudflare"
-  }
+  "kv_namespaces": [
+    {
+      "binding": "KV",
+      "id": "4f7f40756817401aa856d5a909ea69ff",
+      "remote": true
+    }
+  ]
 }
